@@ -1,0 +1,11 @@
+{
+  "name": "STREAM IPTV Player",
+  "short_name": "STREAM",
+  "description": "Persoonlijke IPTV-speler",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111719",
+  "theme_color": "#111719",
+  "orientation": "any",
+  "icons": []
+}
